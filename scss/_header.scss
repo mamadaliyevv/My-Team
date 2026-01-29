@@ -1,0 +1,63 @@
+.site-header {
+    padding: 73px 0 129px;
+}
+
+.header {
+    @include Display($items: center, $space: space-between, $gap: 0px)
+}
+
+.header__left-wrapper {
+    @include Display($items: center, $space: start, $gap: 80px)
+}
+
+.header__nav {
+    @include Display($items: center, $space: start, $gap: 40px)
+}
+
+.header__nav-link {
+    @include TextStyle($FW: 600, $FS: 18px, $LH: 28px, $CLR: $color-white, $MB: 0px);
+    transition: all 0.3s;
+
+    &:hover {
+        color: $color-pink;
+    }
+}
+
+.header__btn{
+    @include ButtonStyle($BC:$color-white, $BG:transparent, $HB:$color-white, $HC:$color-lightgreen)
+}
+
+.header__menu-btn{
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+
+@media (max-width:875px){
+    .site-header{
+        padding: 64px 0 112px;
+    }
+
+    .header__left-wrapper {
+        @include Display($items: center, $space: start, $gap: 48px)
+    }
+    
+}
+
+@media (max-width:598px){
+    .site-header{
+        padding: 48px 0 80px;
+    }
+
+    .header__nav,.header__btn{
+        display: none;
+    }
+    .header__menu-btn{
+        display: block;
+    }
+
+    .header__logo-link>img{
+        width: 128px;
+        height: 32px;
+    }
+}

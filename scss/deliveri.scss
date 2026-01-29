@@ -1,0 +1,20 @@
+.deliveri-section{
+    background-color: $color-lightgreen;
+}
+
+.deliveri__wrapper{
+   width: 932px;
+   text-align: center;
+   margin-top: 140px;
+}
+
+.deliveri__wrapper>h2{
+    @include TextStyle($FW: 700, $FS: 48px, $LH: 48px, $CLR: $color-white, $MB: 0px);
+}
+
+.extralight{
+    color: $color-extralightgreen;
+}
+
+
+    

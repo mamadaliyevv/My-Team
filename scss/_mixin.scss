@@ -1,0 +1,37 @@
+@mixin Display($items, $space, $gap) {
+    display: flex;
+    align-items: $items;
+    justify-content: $space;
+    gap: $gap;
+}
+
+@mixin TextStyle($FW, $FS, $LH, $CLR, $MB) {
+    font-weight: $FW;
+    font-size: $FS;
+    line-height: $LH;
+    color: $CLR;
+    margin-bottom: $MB;
+}
+
+@mixin ButtonStyle($BC, $BG, $HB, $HC) {
+    padding: 10px 32px;
+    border: 2px solid $BC;
+    @include TextStyle($FW:600, $FS:18px, $LH:28px, $CLR:$BC, $MB:0px);
+    border-radius: 30px;
+    background-color: $BG;
+    transition: all 0.3s;
+
+    &:hover{
+        background-color: $HB;
+        border-color: $HB;
+        color: $HC;
+    }
+    
+}
+
+@mixin BG($URL, $S, $P){
+    background-image: url($URL);
+    background-repeat: no-repeat;
+    background-size: $S;
+    background-position: $P;
+}

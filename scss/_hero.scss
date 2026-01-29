@@ -1,0 +1,81 @@
+ .hero-section{
+    @include BG($URL:"../images/bgleft.svg", $S:100px 200px, $P:left top);
+ }
+
+ .hero{
+    padding-bottom: 250px;
+    @include Display($items: center, $space: space-between, $gap: 0px);
+    @include BG($URL:"../images/bgbottom.svg", $S:358px 100px, $P:right bottom);
+ }
+
+ .hero__title-wrapper{
+    max-width: 600px;
+ }
+
+ .hero-title{
+    @include TextStyle($FW: 700, $FS: 100px, $LH: 100px, $CLR: $color-white, $MB: 0px);
+ }
+
+ .hero-title--pink{
+    color: $color-pink;
+ }
+
+ .hero__text-wrapper{
+    max-width: 445px;
+ }
+
+ .hero-line{
+    display: inline-block;
+    width: 50px;
+    height: 4px;
+    background-color: $color-extralightgreen;
+    margin-bottom: 79px;
+ }
+
+ .hero-text{
+    @include TextStyle($FW: 600, $FS: 18px, $LH: 28px, $CLR: $color-white, $MB: 0px);
+ }
+
+ @media (max-width:1090px){
+    .hero-section{
+        background-image: none;
+    }
+ }
+
+ @media (max-width:820px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-title--pink{
+        color: $color-pink;
+     }
+
+    .hero-title{
+        @include TextStyle($FW: 700, $FS: 64px, $LH: 56px, $CLR: $color-white, $MB: 24px);
+     }
+
+     .hero-line{
+        display:none;
+     }
+
+     .hero-text{
+        @include TextStyle($FW: 600, $FS: 15px, $LH: 28px, $CLR: $color-white, $MB: 0px);
+     }
+    
+ }
+
+ @media (max-width:598px){
+    .hero{
+        background-size: contain;
+    }
+
+    .hero-title{
+        @include TextStyle($FW: 700, $FS: 40px, $LH: 40px, $CLR: $color-white, $MB: 18px);
+     }
+
+     .hero-title--pink{
+        color: $color-pink;
+     } 
+ }
